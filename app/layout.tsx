@@ -8,18 +8,18 @@ import { SpeedInsights } from '@vercel/speed-insights/next'
 import Footer from './components/footer'
 import { baseUrl } from './sitemap'
 
-export const metadata: Metadata = {
-  metadataBase: new URL(baseUrl),
+export const metadata = {
+  metadataBase: new URL('https://alanhsiu.github.io'),
   title: {
-    default: 'Next.js Portfolio Starter',
-    template: '%s | Next.js Portfolio Starter',
+    default: 'Cheng-Hsiu (Alan) Hsieh',
+    template: '%s | Cheng-Hsiu (Alan) Hsieh',
   },
-  description: 'This is my portfolio.',
+  description: 'M.S. in Electrical & Computer Engineering at UCLA. Software Engineer & AI Researcher specializing in EDA, Embedded Systems, and Backend Architecture.',
   openGraph: {
-    title: 'My Portfolio',
-    description: 'This is my portfolio.',
-    url: baseUrl,
-    siteName: 'My Portfolio',
+    title: 'Cheng-Hsiu (Alan) Hsieh',
+    description: 'M.S. in Electrical & Computer Engineering at UCLA. Software Engineer & AI Researcher.',
+    url: 'https://alanhsiu.github.io',
+    siteName: 'Cheng-Hsiu Hsieh Portfolio',
     locale: 'en_US',
     type: 'website',
   },
